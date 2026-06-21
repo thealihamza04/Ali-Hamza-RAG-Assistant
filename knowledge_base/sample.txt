@@ -1,0 +1,9 @@
+RAG Chatbot — Sample Knowledge Base Document
+
+This is a placeholder document. Replace or add your own .txt, .md, or .pdf
+files to this knowledge_base/ directory and call POST /ingest to re-index.
+
+The RAG pipeline will load every file here, split it into 500-character chunks
+(with 100-character overlap), embed each chunk using OpenAI text-embedding-3-small,
+store the vectors in a FAISS index, and retrieve the top-6 most relevant chunks
+whenever a user asks a question via POST /chat.
